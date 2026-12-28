@@ -1,0 +1,5630 @@
+{
+ "meta": {
+  "window_start": "2026-12-28",
+  "window_end": "2027-01-03",
+  "compiled": "2026-12-28",
+  "origin": {
+   "label": "Mountain View",
+   "lat": 37.3861,
+   "lng": -122.0839
+  },
+  "geos": [
+   {
+    "id": "south-bay",
+    "label": "South Bay",
+    "rank": 1,
+    "blurb": "San Jose, Saratoga, Sunnyvale, Mountain View"
+   },
+   {
+    "id": "peninsula",
+    "label": "Peninsula",
+    "rank": 2,
+    "blurb": "Los Altos to Colma"
+   },
+   {
+    "id": "sf",
+    "label": "San Francisco",
+    "rank": 3,
+    "blurb": "City and county"
+   },
+   {
+    "id": "east-bay",
+    "label": "Berkeley & Oakland",
+    "rank": 4,
+    "blurb": "Across the bay"
+   },
+   {
+    "id": "outer",
+    "label": "Worth the Drive",
+    "rank": 5,
+    "blurb": "Santa Cruz, Marin, North Bay"
+   }
+  ],
+  "vocab": {
+   "type": [
+    "concert",
+    "festival",
+    "market",
+    "museum",
+    "theater",
+    "dance",
+    "film",
+    "sports",
+    "food",
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": [
+    "club",
+    "amphitheater",
+    "arena",
+    "stadium",
+    "convention-center",
+    "theater",
+    "concert-hall",
+    "church",
+    "park",
+    "street",
+    "gallery",
+    "museum",
+    "civic",
+    "winery",
+    "estate",
+    "ballpark",
+    "bar",
+    "rooftop"
+   ],
+   "cost": [
+    "free",
+    "free-ticketed",
+    "ticketed"
+   ]
+  }
+ },
+ "events": [
+  {
+   "date": "2026-12-28",
+   "title": "Japanese Tea Garden Free Admission Hour",
+   "venue": "Japanese Tea Garden, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "09:00",
+   "outdoor": true,
+   "note": "Free nine to ten on Mondays, Wednesdays and Fridays. San Francisco residents are free any time with ID.",
+   "id": "12-28-japanese-tea-garden-free-admission-hour"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Holiday Ice Rink at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$22",
+   "outdoor": true,
+   "note": "The outdoor rink under the Dewey Monument, open daily through the holidays. $22 including skates; sessions fill from mid-afternoon and the queue is worst between Christmas and New Year.",
+   "id": "12-28-holiday-ice-rink-at-union-square"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten to half three: the decorated 1917 house, the formal garden and the Thistlewyck miniature village. The holiday dressing stays up until 10 January.",
+   "id": "12-28-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Banksy: Limitless",
+   "venue": "150 Powell Street",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "12:00",
+   "note": "An unauthorised survey of the Bristol stencilist in a vacant Powell Street retail floor. Daily from noon. Worth knowing it is a licensed-print show, not a museum retrospective.",
+   "id": "12-28-banksy-limitless"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "SF SPCA Holiday Windows",
+   "venue": "Macy's Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Adoptable puppies and kittens in the Union Square windows, a San Francisco fixture since 1986 and free to stand in front of. Final week — the windows come down after the 31st.",
+   "id": "12-28-sf-spca-holiday-windows"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "13:00",
+   "note": "Twentieth year of the city-wide observance, one principle a day across venues in the Fillmore, Bayview and the Ingleside. Free, but each day's session wants an RSVP.",
+   "id": "12-28-sfs-20th-annual-city-wide-kwanzaa-celebration"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "2026 Kwanzaa Ujima Celebration with Live Sax and Soul Food",
+   "venue": "SF Main Library, Koret Auditorium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "13:00",
+   "confidence": "medium",
+   "note": "Ujima, the third principle: collective work and responsibility. Live saxophone and a soul food spread. The library's own calendar puts a Kwanzaa Ujima event at the Ingleside branch the same afternoon, so check which room before you go.",
+   "id": "12-28-2026-kwanzaa-ujima-celebration-with-live-sax-and-soul-food"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Shen Yun Performing Arts",
+   "venue": "San Jose Center for the Performing Arts",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "dance",
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "14:00",
+   "note": "Classical Chinese dance and orchestra, a touring production with a religious-political backdrop it does not advertise. A matinee, and the only thing in the Center this window.",
+   "id": "12-28-shen-yun-performing-arts"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten in the illuminated garden, with the house lit from the terrace. Dress for Woodside in late December — it is colder on the hill than the forecast for Redwood City suggests.",
+   "id": "12-28-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "The illuminated walk through Strybing's 55 acres, timed entry in 15-minute windows from five, last entry half eight. $32 adult, $20 youth, $10 on Museums For All. Final nights of the run — it closes 3 January.",
+   "id": "12-28-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "2026 Lakeview/OMI Kwanzaa Celebration",
+   "venue": "Minnie & Lovie Ward Rec Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "18:00",
+   "note": "The Ocean View–Merced–Ingleside neighbourhood's own Kwanzaa night, in the rec centre rather than downtown. Free and family-shaped.",
+   "id": "12-28-2026-lakeview-omi-kwanzaa-celebration"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Hayes Valley Comedy Night",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "price": "free with RSVP",
+   "note": "The Function's standing Monday showcase. Free with an Eventbrite RSVP, $20–25 at the door, two drinks minimum. The room is small and the bills are local.",
+   "id": "12-28-hayes-valley-comedy-night"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Motown on Mondays",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "Sixteen years of the same idea: 45s off the Motown, Stax and Northern soul shelves, played loud in a bar with no dance floor to speak of. Free before eight, $5 after.",
+   "id": "12-28-motown-on-mondays"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "venue": "Golden Gate Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:00",
+   "note": "Jinkx Monsoon and BenDeLaCreme's touring holiday revue, closing its San Francisco run at the Golden Gate. Written and sung live rather than lip-synced, which is the whole point of it.",
+   "id": "12-28-the-jinkx-and-dela-holiday-show"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Sade: Selected Works",
+   "venue": "Envelop SF",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:00",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "A 32-speaker spatial-audio listening session — no band, no DJ, just the records played through a dome you sit inside. Two sittings, seven and nine.",
+   "id": "12-28-sade-selected-works"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Town Biz Comedy Night with HellaFunny",
+   "venue": "Mesa Maguey",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "note": "HellaFunny's free Monday night in Temescal. RSVP and buy a plate; the bills lean local and the room is a mezcaleria rather than a club.",
+   "id": "12-28-town-biz-comedy-night-with-hellafunny"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Santa Clara Broncos Women's Basketball vs Dominican",
+   "venue": "Leavey Event Center",
+   "city": "Santa Clara",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "19:00",
+   "confidence": "low",
+   "note": "A non-conference tune-up in a 4,700-seat campus arena — cheap, walkable and loud enough. The resale feed also shows this matchup on the 29th at five, so confirm the tip-off before travelling.",
+   "id": "12-28-santa-clara-broncos-womens-basketball-vs-dominican"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Asi Wind Experience",
+   "venue": "Marines' Memorial Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:30",
+   "note": "Close-up card work in a 650-seat room, which should not work and does. Three nights only, Monday to Wednesday. Wind's material is built on memory and misdirection rather than apparatus.",
+   "id": "12-28-asi-wind-experience"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Larry Vuckovich All-Stars",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$28–49",
+   "genre": [
+    "jazz"
+   ],
+   "note": "Montenegro-born, San Francisco-resident bebop pianist, 89 this year and still leading a band. Balkan modes folded into hard bop — nobody else sounds like this. $28–49.",
+   "id": "12-28-larry-vuckovich-all-stars"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Mirthquake: Monday Live Comedy in the Richmond",
+   "venue": "Mirthquake",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:00",
+   "note": "A weekly Richmond District stand-up night with $5 drinks, 21+. Free tickets by RSVP; the address comes with the booking.",
+   "id": "12-28-mirthquake-monday-live-comedy-in-the-richmond"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Man or Astro-man? with The Subsonics",
+   "venue": "Bottom of the Hill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$40 ($49.96 adv) · sold out",
+   "genre": [
+    "punk and hardcore",
+    "indie and art rock"
+   ],
+   "note": "Alabama's surf-instrumental cult band, still touring behind a wall of oscilloscopes and theremin. The Subsonics bring Atlanta garage-punk minimalism. Sold out — the first of two nights and the start of Bottom of the Hill's farewell week for its owners of 35 years.",
+   "id": "12-28-man-or-astro-man-with-the-subsonics"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Ken Russell's The Devils (4K Restoration)",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:00",
+   "note": "Russell's 1971 hysteria about a possessed convent, banned and cut for decades and still the most unhinged thing in British cinema. The 4K restoration puts back what the censors took.",
+   "id": "12-28-ken-russells-the-devils-4k-restoration"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Krazy for Karaoke",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "21:00",
+   "note": "The Knockout's Monday karaoke, read off the venue's DICE calendar. Nine until close in a Mission bar that takes it seriously without being precious about it.",
+   "id": "12-28-krazy-for-karaoke"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Karaoke Chaos",
+   "venue": "Great Star Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "confidence": "medium",
+   "note": "Karaoke from the stage of a 1925 Chinatown opera house, which is a better setting for it than any bar in the city. No time published this run.",
+   "id": "12-28-karaoke-chaos"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Vienna Teng",
+   "venue": "Freight & Salvage",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "genre": [
+    "folk and americana",
+    "indie and art rock"
+   ],
+   "confidence": "medium",
+   "note": "The second of two nights — chamber-pop piano songs with an engineer's precision, and the only Bay Area dates Teng plays this year. No route published a start time for the Monday show; the Sunday one was at seven.",
+   "id": "12-28-vienna-teng"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Holiday Ice Rink at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$22",
+   "outdoor": true,
+   "note": "Open from ten; $22 with skates. BART Powell rather than a garage this week.",
+   "id": "12-29-holiday-ice-rink-at-union-square"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "The decorated house and garden, ten until half three.",
+   "id": "12-29-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Filoli Unwrapped",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "An hour inside the decorated house with someone explaining how it was dressed and why — the one Filoli ticket that is a talk rather than a walk. Eleven to noon.",
+   "id": "12-29-filoli-unwrapped"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Banksy: Limitless",
+   "venue": "150 Powell Street",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "12:00",
+   "note": "Licensed-print survey in a Powell Street retail floor, daily from noon.",
+   "id": "12-29-banksy-limitless"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SF SPCA Holiday Windows",
+   "venue": "Macy's Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Adoptable animals in the Union Square windows, free to watch. Down after the 31st.",
+   "id": "12-29-sf-spca-holiday-windows"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "14:00",
+   "note": "Day two of the city-wide observance, two until eight. Free with RSVP.",
+   "id": "12-29-sfs-20th-annual-city-wide-kwanzaa-celebration"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten in the lit garden. Layers.",
+   "id": "12-29-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "San Jose State Spartans vs Lincoln University",
+   "venue": "Provident Credit Union Event Center",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "16:30",
+   "note": "A non-conference men's game in SJSU's on-campus arena. Cheap, 20 minutes from Mountain View and usually half empty, which is its own kind of pleasant.",
+   "id": "12-29-san-jose-state-spartans-vs-lincoln-university"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Noe Valley Night Market",
+   "venue": "Noe Valley Town Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "market"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "17:00",
+   "outdoor": true,
+   "confidence": "medium",
+   "note": "Makers and food stalls on the square from five until eight. The Town Square's own page publishes dates month by month and did not carry this one, so the date comes from Funcheap alone.",
+   "id": "12-29-noe-valley-night-market"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "Timed entry from five, last entry half eight, gates close at 8.45. Some 15-minute slots are already sold out for the New Year nights.",
+   "id": "12-29-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Orlando (35mm)",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "18:00",
+   "note": "Sally Potter's 1992 Woolf adaptation on film, Tilda Swinton ageing four centuries without aging. The 35mm print is the reason to go rather than stream it.",
+   "id": "12-29-orlando-35mm"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SF History Night: Pacific Heights",
+   "venue": "San Francisco Historical Society",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$10",
+   "confidence": "medium",
+   "note": "A neighbourhood history talk on Pacific Heights — the fire line of 1906, the mansions that survived it and the ones that did not. $10, free to members.",
+   "id": "12-29-sf-history-night-pacific-heights"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Mezcal and Mole Comedy Night",
+   "venue": "Mesa Maguey",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "note": "The Tuesday half of Mesa Maguey's free comedy pair. RSVP, eat something, 21+.",
+   "id": "12-29-mezcal-and-mole-comedy-night"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "We Are The Land: Between Earth and Sky",
+   "venue": "Fort Mason Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "19:00",
+   "confidence": "medium",
+   "note": "The American Indian Cultural District's installation on the Fort Mason campus, seven until ten on three consecutive nights. Fort Mason's events page lists the run with no times beyond that; it is the only dated programming the campus has this week.",
+   "id": "12-29-we-are-the-land-between-earth-and-sky"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Hayes Valley Comedy Night",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:30",
+   "price": "free with RSVP",
+   "note": "The Tuesday edition of The Function's free showcase. RSVP free, $20–25 on the door, two-drink minimum.",
+   "id": "12-29-hayes-valley-comedy-night"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Asi Wind Experience",
+   "venue": "Marines' Memorial Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:30",
+   "note": "Second of three nights of close-up card work scaled to a proscenium.",
+   "id": "12-29-asi-wind-experience"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Silver Cloud Comedy: A Bay Area Stand-Up Showcase",
+   "venue": "Silver Cloud Restaurant & Karaoke Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:00",
+   "note": "Stand-up in a Marina karaoke bar, which is exactly as unpromising and as good as it sounds. No cover listed.",
+   "id": "12-29-silver-cloud-comedy-a-bay-area-stand-up-showcase"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Malaphor, Mayya and Please Don't Eat Me",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "indie and art rock"
+   ],
+   "note": "Three local bands at the Knockout, the kind of bill that only reaches the digest through the venue's DICE feed. Eight o'clock.",
+   "id": "12-29-malaphor-mayya-and-please-dont-eat-me"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The Klezmatics",
+   "venue": "Freight & Salvage",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$39–44",
+   "genre": [
+    "world and traditional",
+    "jazz"
+   ],
+   "note": "Forty years of New York klezmer that never settled into heritage music — Yiddish song next to free-jazz horn playing and Woody Guthrie settings. First of two nights, $39–44.",
+   "id": "12-29-the-klezmatics"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Last Tuesdays Comedy at The Layover",
+   "venue": "The Layover",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:00",
+   "note": "Monthly showcase in a downtown Oakland bar, free with an RSVP. Downtown garages shut their gates at seven on weeknights — walk from 19th Street BART.",
+   "id": "12-29-last-tuesdays-comedy-at-the-layover"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "$6 Drive-In Movie Night",
+   "venue": "Solano 2 Drive In",
+   "city": "Concord",
+   "geo": "east-bay",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "20:30",
+   "price": "$6",
+   "outdoor": true,
+   "note": "The standing Tuesday price at the Solano — $6 an adult, $2 a child, two features. One of three working drive-ins left in the Bay Area.",
+   "id": "12-29-6-drive-in-movie-night"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Man or Astro-man? with The Subsonics",
+   "venue": "Bottom of the Hill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$40 ($49.96 adv) · sold out",
+   "genre": [
+    "punk and hardcore"
+   ],
+   "note": "Night two, with DJ Sid Presley between sets. Also sold out. If you want into Bottom of the Hill this week and have no ticket, Wednesday is the only night still selling.",
+   "id": "12-29-man-or-astro-man-with-the-subsonics"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Kilowatt Karaoke",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "21:00",
+   "note": "Read off the venue's DICE calendar, which is the only route to this room. Nine o'clock, Mission, free.",
+   "id": "12-29-kilowatt-karaoke"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "DJ Huffy: House / Not House",
+   "venue": "Make-Out Room",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Huffy playing either side of the line all night — Chicago and Detroit records next to whatever is adjacent to them. Free.",
+   "id": "12-29-dj-huffy-house-not-house"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Karaoke and TWANGO",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "genre": [
+    "country"
+   ],
+   "note": "Madrone's standing Tuesday pair — karaoke early, TWANGO's country and western records later. Free.",
+   "id": "12-29-karaoke-and-twango"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Boney James",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "price": "$89–149",
+   "genre": [
+    "jazz",
+    "soul and funk"
+   ],
+   "note": "First of three nights of radio-formatted saxophone — smooth jazz played very well by a man with four Grammy nominations for it. $89–149, which is the most expensive residency Yoshi's runs.",
+   "id": "12-29-boney-james"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Japanese Tea Garden Free Admission Hour",
+   "venue": "Japanese Tea Garden, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "09:00",
+   "outdoor": true,
+   "note": "Free nine to ten. SF residents free any time with ID.",
+   "id": "12-30-japanese-tea-garden-free-admission-hour"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Holiday Ice Rink at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$22",
+   "outdoor": true,
+   "note": "$22 with skates, from ten.",
+   "id": "12-30-holiday-ice-rink-at-union-square"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten until half three.",
+   "id": "12-30-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts",
+   "venue": "Yerba Buena Center for the Arts",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free",
+   "start": "11:00",
+   "note": "YBCA's galleries are free every Wednesday, eleven to eight — Dread Scott's The Body Politic and Rael San Fratello's Prototypes and Provocations are both up until the end of January. GaHee Park's Behind the Curtain closes on 3 January.",
+   "id": "12-30-free-admission-day-at-yerba-buena-center-for-the-arts"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Banksy: Limitless",
+   "venue": "150 Powell Street",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "12:00",
+   "note": "Daily from noon on Powell Street.",
+   "id": "12-30-banksy-limitless"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SF SPCA Holiday Windows",
+   "venue": "Macy's Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Free, from noon, penultimate day.",
+   "id": "12-30-sf-spca-holiday-windows"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "16:00",
+   "note": "Day three, four until nine. Free with RSVP.",
+   "id": "12-30-sfs-20th-annual-city-wide-kwanzaa-celebration"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten in the lit garden.",
+   "id": "12-30-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "Timed entry from five. Four nights of the run left.",
+   "id": "12-30-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Rent",
+   "venue": "San Francisco Playhouse",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$60–145",
+   "confidence": "medium",
+   "note": "Larson's 1996 musical in the Playhouse's 199-seat Union Square room, where it reads as a chamber piece rather than a stadium one. The only performance this week with a published time, because the Playhouse prints none; $60–145, with $5 off through Funcheap.",
+   "id": "12-30-rent"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "San Jose Sea Lions vs Boston Fleet",
+   "venue": "SAP Center",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "arena",
+   "cost": "ticketed",
+   "start": "19:00",
+   "note": "Professional women's hockey at the SAP Center, seven o'clock — the Sea Lions' first season and tickets still cost less than a Sharks upper bowl.",
+   "id": "12-30-san-jose-sea-lions-vs-boston-fleet"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "We Are The Land: Between Earth and Sky",
+   "venue": "Fort Mason Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "19:00",
+   "confidence": "medium",
+   "note": "The American Indian Cultural District's installation on the Fort Mason campus, seven until ten on three consecutive nights. Fort Mason's events page lists the run with no times beyond that; it is the only dated programming the campus has this week.",
+   "id": "12-30-we-are-the-land-between-earth-and-sky"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SF Chamber Orchestra: Rising Stars, A New Year's Celebration",
+   "venue": "Herbst Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "free",
+   "start": "19:30",
+   "genre": [
+    "classical and opera"
+   ],
+   "note": "The SF Chamber Orchestra has given its concerts away free for 70 years, and this is the New Year programme with its young soloists. Members seated from half six, general doors 7.15. Free, and the Herbst is the best-sounding of the Civic Center halls.",
+   "id": "12-30-sf-chamber-orchestra-rising-stars-a-new-years-celebration"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Free Comedy Night at The Function",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:30",
+   "price": "free with RSVP",
+   "note": "Wednesday's free showcase, RSVP or $20–25 at the door.",
+   "id": "12-30-free-comedy-night-at-the-function"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Asi Wind Experience",
+   "venue": "Marines' Memorial Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:30",
+   "note": "Final night of three.",
+   "id": "12-30-asi-wind-experience"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Cobb's Comedy Countdown",
+   "venue": "Cobb's Comedy Club",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "confidence": "medium",
+   "note": "Two shows, half seven and ten, in North Beach. Cobb's own calendar answered 429 to this run twice, so the times come from SF Station rather than the club.",
+   "id": "12-30-cobbs-comedy-countdown"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Boney James",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$89–149",
+   "genre": [
+    "jazz"
+   ],
+   "note": "Night two, half seven and half nine. $89–149.",
+   "id": "12-30-boney-james"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Joey Quiñones",
+   "venue": "Great American Music Hall",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$34.50–55",
+   "genre": [
+    "soul and funk",
+    "latin and cumbia"
+   ],
+   "note": "Thee Sinseers' frontman solo — Southern California sweet soul with the reverb and the heartbreak intact, a sound that sells out rooms twice this size in Los Angeles. Doors seven, $34.50–55.",
+   "id": "12-30-joey-qui-ones"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Club Darc 2026: Justice",
+   "venue": "Pier 48",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Four nights of warehouse bookings in Shed A on Pier 48, opening with the French duo's live show; Fcukers are on the same bill. Eight o'clock, and the pier is a 12-minute walk from the T line.",
+   "id": "12-30-club-darc-2026-justice"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Horse Rider and Child Eater",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "punk and hardcore",
+    "experimental and improv"
+   ],
+   "note": "Los Angeles and New Jersey noise-rock on a four-band bill with Ulyssescfm and Dog Houses. The DICE feed lists this twice under two ticket links; it is one show.",
+   "id": "12-30-horse-rider-and-child-eater"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Primus with Secret Chiefs 3",
+   "venue": "Fox Theater",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$78.15–263",
+   "genre": [
+    "indie and art rock",
+    "metal"
+   ],
+   "note": "First of two: Claypool, LaLonde and the returning Tim Alexander playing the catalogue, with Trey Spruance's Secret Chiefs 3 opening — surf-metal-Gnostic chamber music, and the better half of the bill for anyone who already knows Primus. Doors seven, $78–263.",
+   "id": "12-30-primus-with-secret-chiefs-3"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Derek Hough: Dance for the Holidays",
+   "venue": "San Jose Civic",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "dance"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "20:00",
+   "confidence": "medium",
+   "note": "The last stop of the ballroom-television tour, eight o'clock. The venue's JamBase mirror does not carry it; the date is confirmed on the city's own tourism listing and on Ticketmaster's tour schedule.",
+   "id": "12-30-derek-hough-dance-for-the-holidays"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "BUNT.",
+   "venue": "Warehouse",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "German dance-pop production duo in a San Jose warehouse room, eight o'clock.",
+   "id": "12-30-bunt"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Jeff Applebaum",
+   "venue": "Rooster T. Feathers",
+   "city": "Sunnyvale",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "confidence": "medium",
+   "note": "Sunnyvale's comedy club, which has been in the same strip since 1979. Eight o'clock. The venue's own ticketing site answered 503 this run; the date is from sanjose.events.",
+   "id": "12-30-jeff-applebaum"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "The Lemon Twigs with Tchotchke",
+   "venue": "Moe's Alley",
+   "city": "Santa Cruz",
+   "geo": "outer",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$39.01",
+   "genre": [
+    "indie and art rock"
+   ],
+   "note": "The D'Addario brothers' power-pop pastiche in a 250-capacity Santa Cruz room the night before they play the Chapel. Eight o'clock, doors seven, $39.01 — a third of what the San Francisco show costs, which is the argument for the drive over the hill.",
+   "id": "12-30-the-lemon-twigs-with-tchotchke"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Thievery Corporation with Alex Unger",
+   "venue": "The Independent",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club",
+    "world and traditional"
+   ],
+   "note": "Added by demand after the New Year's Eve show sold out: Washington's dub-and-bossa collective in a 500-capacity room, which is a quarter of the size they normally play here. Nine o'clock.",
+   "id": "12-30-thievery-corporation-with-alex-unger"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Shannon Shaw with Tino Drima",
+   "venue": "Bottom of the Hill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$100 ($118.26 adv)",
+   "genre": [
+    "soul and funk",
+    "punk and hardcore"
+   ],
+   "note": "Shannon and the Clams' singer fronting the second half of Bottom of the Hill's farewell week. A hundred dollars face, which is not a typo — the money is the point, and Wednesday is the only one of the four nights still selling.",
+   "id": "12-30-shannon-shaw-with-tino-drima"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Disco Dive DJ Night",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Nine o'clock in the Mission, off the venue's DICE calendar.",
+   "id": "12-30-disco-dive-dj-night"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Insidelands",
+   "venue": "Cornerstone",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$17.48",
+   "confidence": "medium",
+   "note": "A one-night indoor burlesque of a festival, nine o'clock on Shattuck, $17.48. Cornerstone's own events page has not updated past November, so this comes from the East Bay Express.",
+   "id": "12-30-insidelands"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Calitalo Disco with DJ Nino Msk",
+   "venue": "Make-Out Room",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "22:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Italo-disco and its California cousins, ten until close, free. Nino Msk plays four different rooms this week, which tells you something about the state of the DJ economy.",
+   "id": "12-30-calitalo-disco-with-dj-nino-msk"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Nu Noize New Year's and Fillmore Sessions",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "genre": [
+    "hip-hop",
+    "soul and funk"
+   ],
+   "note": "A double bill of Madrone's own nights — the Fillmore Sessions showcase plus a pre-New-Year dance floor. No cover published.",
+   "id": "12-30-nu-noize-new-years-and-fillmore-sessions"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "ILLENIUM",
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Three consecutive nights of melodic bass in the Civic — the largest booking of the week by head count. Songkick carries the dates and no times; BART Civic Center is three minutes' walk and the garage is $45.",
+   "id": "12-30-illenium"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "The Klezmatics",
+   "venue": "Freight & Salvage",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "genre": [
+    "world and traditional"
+   ],
+   "note": "Second night. If you only make one Freight show this week, make it this one — the first night's programme was the standards and the second usually opens out.",
+   "id": "12-30-the-klezmatics"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Fleetwood Macramé",
+   "venue": "Ivy Room",
+   "city": "Albany",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "An all-woman Fleetwood Mac tribute, first of two nights in a 150-capacity Albany bar. A tribute act, so never the best thing on a night — but the Ivy Room is where San Pablo Avenue still has a scene.",
+   "id": "12-30-fleetwood-macram"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Noon Year's Eve Party at the Bay Area Discovery Museum",
+   "venue": "Bay Area Discovery Museum",
+   "city": "Sausalito",
+   "geo": "outer",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "09:00",
+   "price": "$35",
+   "note": "Nine in the morning at Fort Baker, under the north tower of the bridge, countdown at noon. $35, $10 members, free under one.",
+   "id": "12-31-noon-years-eve-party-at-the-bay-area-discovery-museum"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Free Noon Year's Eve at Thrive City",
+   "venue": "Thrive City",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "09:30",
+   "outdoor": true,
+   "note": "A midday countdown in the plaza outside Chase Center for people whose children will not make midnight. Free, half nine onward.",
+   "id": "12-31-free-noon-years-eve-at-thrive-city"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Holiday Ice Rink at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$22",
+   "outdoor": true,
+   "note": "Final skate of 2026, from ten. $22.",
+   "id": "12-31-holiday-ice-rink-at-union-square"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "San Francisco's 12ft Sugar Castle",
+   "venue": "The Westin St. Francis",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "10:00",
+   "note": "The hotel's annual two-tonne sugar sculpture, free to walk in and look at. Comes down on 2 January.",
+   "id": "12-31-san-franciscos-12ft-sugar-castle"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten until half three on New Year's Eve.",
+   "id": "12-31-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Five Free Guided Walking Tours of San Francisco",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "10:30",
+   "outdoor": true,
+   "note": "City Guides volunteers run five tours on New Year's Eve, free with donations welcome. Half ten start.",
+   "id": "12-31-five-free-guided-walking-tours-of-san-francisco"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Noon Year's Eve at the San Francisco Zoo",
+   "venue": "San Francisco Zoo",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven until one, with the countdown at noon. Zoo admission applies.",
+   "id": "12-31-noon-years-eve-at-the-san-francisco-zoo"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Curious Countdown",
+   "venue": "Exploratorium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "talk"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Eleven to four, countdowns on the hour rather than at midnight. The museum closes at five and there is no After Dark tonight.",
+   "id": "12-31-curious-countdown"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Walking Tour: 1850s San Francisco, Paris of the Pacific",
+   "venue": "Transamerica Pyramid Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven o'clock from the Pyramid — the Gold Rush waterfront, which is now several blocks inland.",
+   "id": "12-31-walking-tour-1850s-san-francisco-paris-of-the-pacific"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Downtown Pleasant Hill Noon Year's Eve",
+   "venue": "Downtown Pleasant Hill",
+   "city": "Pleasant Hill",
+   "geo": "east-bay",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven o'clock, countdown at noon, free. Pleasant Hill is not in the brief's region lists; filed east-bay by proximity.",
+   "id": "12-31-downtown-pleasant-hill-noon-years-eve"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "No Cover New Year's at Tipsy Putt",
+   "venue": "Tipsy Putt",
+   "city": "Emeryville",
+   "geo": "east-bay",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "11:00",
+   "note": "Indoor mini golf and no cover from eleven in the morning.",
+   "id": "12-31-no-cover-new-years-at-tipsy-putt"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Filoli Unwrapped",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Eleven to noon inside the dressed house.",
+   "id": "12-31-filoli-unwrapped"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Balloon Drop",
+   "venue": "Portola Branch Library",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "11:30",
+   "note": "Half eleven to half twelve, balloons at noon, in a branch library in the Portola. All branches close at five today and are shut tomorrow.",
+   "id": "12-31-new-years-balloon-drop"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Macy's Holiday Windows: Final Day",
+   "venue": "Macy's Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Last day of the SPCA windows. Free.",
+   "id": "12-31-macys-holiday-windows-final-day"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "24 Hours New Year's Eve Meditative Celebration",
+   "venue": "Brahma Kumaris Meditation Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "church",
+   "cost": "free",
+   "start": "12:00",
+   "note": "A full day of silent sitting from noon through to nine tomorrow morning, with a shorter evening session at half six. Free, RSVP, in person or on Zoom.",
+   "id": "12-31-24-hours-new-years-eve-meditative-celebration"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Banksy: Limitless",
+   "venue": "150 Powell Street",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "12:00",
+   "note": "From noon on Powell Street.",
+   "id": "12-31-banksy-limitless"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve at Christmas in the Park",
+   "venue": "Plaza de César Chávez",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "festival",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Noon until midnight on the plaza among the animated displays, free with donations accepted. The cheapest family midnight in the South Bay and the only one you can walk out of at any point.",
+   "id": "12-31-new-years-eve-at-christmas-in-the-park"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "41st Annual Japanese New Year Bell-Ringing Ceremony",
+   "venue": "Asian Art Museum",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "festival"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "13:00",
+   "featured": true,
+   "note": "One o'clock: 108 strikes of a 16th-century bronze bell, one for each earthly desire, in the museum's atrium. Forty-one years of it. The single most worthwhile free-standing hour of this week, and it is over by half two.",
+   "id": "12-31-41st-annual-japanese-new-year-bell-ringing-ceremony"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Irish New Year's Celebration at 4pm",
+   "venue": "The Irish Times",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "16:00",
+   "note": "Midnight in Dublin is four in the afternoon here, which is the joke and also the sensible option. Free.",
+   "id": "12-31-irish-new-years-celebration-at-4pm"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten. Filoli publishes no New Year closure list, and these are the hours its events page shows.",
+   "id": "12-31-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kali Uchis NYE",
+   "venue": "Pier 80",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "17:00",
+   "genre": [
+    "latin and cumbia",
+    "pop and k-pop"
+   ],
+   "note": "Five o'clock start in the Pier 80 warehouse with Tokischa, Snow Tha Product and a long DJ undercard. The earliest doors of any major show tonight, and the furthest walk from transit.",
+   "id": "12-31-kali-uchis-nye"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "New Year's Eve in the lit garden, timed entry from five, last entry half eight. It does not run to midnight.",
+   "id": "12-31-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
+   "venue": "A Grape in the Fog",
+   "city": "Pacifica",
+   "geo": "peninsula",
+   "type": [
+    "food"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "17:00",
+   "note": "Five o'clock in a Pacifica wine bar, free with RSVP, 21+, walk-ins after nine. Pacifica is not in the brief's region lists; filed peninsula by proximity.",
+   "id": "12-31-nye-celebration-bubbles-and-more-at-a-grape-in-the-fog"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Santa Cruz's Last Night DIY New Year's Eve Parade and Street Party",
+   "venue": "Saturn Cafe Parking Lot",
+   "city": "Santa Cruz",
+   "geo": "outer",
+   "type": [
+    "festival",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "17:30",
+   "outdoor": true,
+   "featured": true,
+   "note": "Half five in a diner car park, then a parade through downtown Santa Cruz with whatever anyone has built. No sponsors, no stage, no admission — it is the only thing on this list that nobody is selling. Worth the drive over 17 on its own terms.",
+   "id": "12-31-santa-cruzs-last-night-diy-new-years-eve-parade-and-street-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "SF's 20th Annual Kwanzaa Celebration and NYE Bash with the Mary Jane Girls",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "concert"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "18:00",
+   "price": "$35",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "The city-wide Kwanzaa programme closes with a New Year's Eve bash and a set from the Mary Jane Girls, the Rick James-assembled group that made 'In My House'. $35, six o'clock.",
+   "id": "12-31-sfs-20th-annual-kwanzaa-celebration-and-nye-bash-with-the-mary-jane-girls"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Union Square's Great Holiday Tree for New Year's Eve",
+   "venue": "Union Square Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "18:00",
+   "outdoor": true,
+   "note": "The tree is lit through the New Year, six o'clock onward, free. Its final night is tomorrow.",
+   "id": "12-31-union-squares-great-holiday-tree-for-new-years-eve"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve 2027: Puttin' on the Glitz",
+   "venue": "Hotel Nikko",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "18:00",
+   "price": "$150",
+   "note": "Six until one in the Nikko's ballrooms, $150 a head and $2,000 for a table of eight. Listed for completeness; it is a hotel party.",
+   "id": "12-31-new-years-eve-2027-puttin-on-the-glitz"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Midnight at Nine: Early 9pm New Year's Eve",
+   "venue": "Park Station",
+   "city": "Alameda",
+   "geo": "east-bay",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "18:00",
+   "note": "Midnight observed three hours early so everyone can go to bed. Free admission from six.",
+   "id": "12-31-midnight-at-nine-early-9pm-new-years-eve"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve Comedy Bash 2027",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$10",
+   "note": "Seven o'clock with a free after-party, $10 with the Funcheap code. The cheapest ticketed comedy of the night.",
+   "id": "12-31-new-years-eve-comedy-bash-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Flight Club: Adult Flight Night",
+   "venue": "House of Air",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$20/hr",
+   "note": "Trampolines in a Presidio hangar, 18+, $20 an hour, from seven. An unusually sensible way to spend the early part of the evening.",
+   "id": "12-31-flight-club-adult-flight-night"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "NYE 2027 Journey Tribute: Rockin' Into the New Year",
+   "venue": "Alameda Theatres & Cineplex",
+   "city": "Alameda",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$41.75",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "A Journey tribute and a carnival in the 1932 Alameda Theatre, $41.75 general. The building is an art deco landmark and worth the ticket on its own.",
+   "id": "12-31-nye-2027-journey-tribute-rockin-into-the-new-year"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Trevor Wallace",
+   "venue": "San Jose Improv",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:00",
+   "note": "Seven and half ten, the first two of seven shows across four nights. The Improv's New Year's run is the busiest comedy booking in the South Bay this week.",
+   "id": "12-31-trevor-wallace"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "We Are The Land: Between Earth and Sky",
+   "venue": "Fort Mason Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "19:00",
+   "confidence": "medium",
+   "note": "The American Indian Cultural District's installation on the Fort Mason campus, seven until ten on three consecutive nights. Fort Mason's events page lists the run with no times beyond that; it is the only dated programming the campus has this week.",
+   "id": "12-31-we-are-the-land-between-earth-and-sky"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Ring in 2027: Free NYE Orchestra Concert with SF Chamber",
+   "venue": "First Congregational Church",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "church",
+   "cost": "free",
+   "start": "19:30",
+   "genre": [
+    "classical and opera"
+   ],
+   "note": "The same Rising Stars programme the Chamber Orchestra gave at the Herbst on Wednesday, free again, half seven, in the Dana Street church. No ticket needed.",
+   "id": "12-31-ring-in-2027-free-nye-orchestra-concert-with-sf-chamber"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Cash Levy",
+   "venue": "Rooster T. Feathers",
+   "city": "Sunnyvale",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "confidence": "medium",
+   "note": "Half seven and half ten in Sunnyvale, the late show through midnight.",
+   "id": "12-31-cash-levy"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve Party",
+   "venue": "The Catalyst",
+   "city": "Santa Cruz",
+   "geo": "outer",
+   "type": [
+    "concert",
+    "festival"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$94.95+",
+   "note": "Santa Cruz's main room does its own midnight, half seven, and prices it from $94.95 — the Catalyst has been the only game in town on this date since 1969.",
+   "id": "12-31-new-years-eve-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sober New Year's Eve Party",
+   "venue": "San Francisco Dharma Collective",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "church",
+   "cost": "free",
+   "start": "20:00",
+   "note": "Eight o'clock, free, donations accepted. The only listed midnight in the city with no bar.",
+   "id": "12-31-sober-new-years-eve-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Cimafunk",
+   "venue": "Miner Auditorium, SFJAZZ",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "latin and cumbia",
+    "soul and funk"
+   ],
+   "featured": true,
+   "note": "Erik Rodriguez's band out of Pinar del Río — Cuban timba rebuilt on James Brown's rhythm section, and the most physically convincing live act SFJAZZ books. Eight o'clock, the first of two sets.",
+   "id": "12-31-cimafunk"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Club Darc 2026: Jamie xx and Honey Dijon",
+   "venue": "Pier 48",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$161.36",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The big warehouse midnight: Jamie Smith and Honey Dijon in Shed A on Pier 48 from eight, $161.36. Expensive, and the only New Year's Eve booking in the city with two DJs of that standing on one bill.",
+   "id": "12-31-club-darc-2026-jamie-xx-and-honey-dijon"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Dante's New Year's Eve Gala: Sango and Leon Thomas",
+   "venue": "The Hibernia",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "hip-hop",
+    "soul and funk"
+   ],
+   "note": "Eight until two in the 1892 bank hall on Jones Street — marble, a dome, and a bill running from Sango's beat music to Leon Thomas and Rochelle Jordan, with Big Sean billed. The building is the reason to go.",
+   "id": "12-31-dantes-new-years-eve-gala-sango-and-leon-thomas"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Disco Plastique! New Year's Eve",
+   "venue": "Make-Out Room",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$20/$30 cash",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "DJs 2shy-shy and melt w/U, eight o'clock, $20 before ten and $30 after, cash at the door.",
+   "id": "12-31-disco-plastique-new-years-eve"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "It's a Kumbia Dark New Year's Eve Show and Dance Party",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "note": "Kumbia Dark's gothic cumbia — Selena by way of the Cure — eight o'clock at the Knockout. The best cheap midnight in the Mission.",
+   "id": "12-31-its-a-kumbia-dark-new-years-eve-show-and-dance-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Free New Year's Eve Party at Wild Side West",
+   "venue": "Wild Side West",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:00",
+   "note": "DJs and champagne at the Bernal Heights lesbian bar that has been open since 1962. Eight until one, no cover.",
+   "id": "12-31-free-new-years-eve-party-at-wild-side-west"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve Party at PABU",
+   "venue": "PABU Izakaya",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "food"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "20:00",
+   "confidence": "low",
+   "note": "Eight o'clock in the Financial District izakaya.",
+   "id": "12-31-new-years-eve-party-at-pabu"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sa-Wa-Di Paradise 2027 at Osha Thai",
+   "venue": "Osha Thai Embarcadero",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "food",
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "20:00",
+   "confidence": "low",
+   "note": "Eight o'clock on the Embarcadero, which is the right side of town for the midnight fireworks.",
+   "id": "12-31-sa-wa-di-paradise-2027-at-osha-thai"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Boney James",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$89–149",
+   "genre": [
+    "jazz"
+   ],
+   "note": "Two sets, eight and eleven, the late one running through midnight. $89–149.",
+   "id": "12-31-boney-james"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Oakland's New Year's Eve Comedy Bash 2027",
+   "venue": "Fluid510",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$15",
+   "note": "Eight o'clock downtown, $15 with the Funcheap code.",
+   "id": "12-31-oaklands-new-years-eve-comedy-bash-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Deltron 3030 with Souls of Mischief and Prince Paul",
+   "venue": "The Warfield",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "20:30",
+   "genre": [
+    "hip-hop"
+   ],
+   "featured": true,
+   "note": "Del, Dan the Automator and Kid Koala performing the 2000 album in full, with Souls of Mischief — Oakland's own — underneath and Prince Paul DJing. Half eight. Nothing else on New Year's Eve has this much Bay Area hip-hop history in one room.",
+   "id": "12-31-deltron-3030-with-souls-of-mischief-and-prince-paul"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "HellaFuNYE Comedy Night 2027",
+   "venue": "Columbus Cafe",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:30",
+   "note": "Half eight in North Beach with a free after-party and, per the listing, free Golden Boy pizza.",
+   "id": "12-31-hellafunye-comedy-night-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Whack Donuts NYE with Retro Games",
+   "venue": "Whack Donuts",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:30",
+   "note": "Half eight, free, arcade cabinets and doughnuts.",
+   "id": "12-31-whack-donuts-nye-with-retro-games"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Lemon Twigs with Tchotchke",
+   "venue": "The Chapel",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$55–65",
+   "genre": [
+    "indie and art rock",
+    "pop and k-pop"
+   ],
+   "featured": true,
+   "note": "folkYEAH!'s New Year's Eve booking: Brian and Michael D'Addario doing Big Star and Badfinger better than most of the people who were there. Candle and DJ Matt Stout either side. Doors eight, show nine, $55–65, all ages.",
+   "id": "12-31-the-lemon-twigs-with-tchotchke"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Thievery Corporation",
+   "venue": "The Independent",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "sold out",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Sold out, open bar all night, nine o'clock. The Wednesday show was added because this one went.",
+   "id": "12-31-thievery-corporation"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gasolina Reggaetón Party",
+   "venue": "Great American Music Hall",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$18–27",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "note": "Perreo in the gilded balconies, nine until late, 18+, $18–27 — the cheapest midnight in a good room this year.",
+   "id": "12-31-gasolina-reggaet-n-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Shannon Shaw with Will Sprott",
+   "venue": "Bottom of the Hill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$100 · sold out",
+   "genre": [
+    "soul and funk",
+    "punk and hardcore"
+   ],
+   "note": "The last New Year's Eve under the owners who ran this room for 35 years. Sold out at $100 a head, DJs Sid Presley and Classic Bar Music, doors eight.",
+   "id": "12-31-shannon-shaw-with-will-sprott"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve Ball",
+   "venue": "Rickshaw Stop",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$10.01–25",
+   "genre": [
+    "latin and cumbia",
+    "indie and art rock"
+   ],
+   "note": "Klub Nocturno's ball — rock en español, cumbia and 1980s new wave, nine o'clock, $10.01 to $25 depending how early you bought. The best-value midnight on this list.",
+   "id": "12-31-new-years-eve-ball"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve with Tainted Love",
+   "venue": "Bimbo's 365 Club",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "sold out",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "Eighties covers in a 1931 North Beach supper club with Harold Ray and East Side Dynamite opening — a tribute band, but the room is the draw and it is sold out. 21+, doors eight.",
+   "id": "12-31-new-years-eve-with-tainted-love"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Return of Jackie and Judy with Street Eaters",
+   "venue": "The Fillmore",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "punk and hardcore"
+   ],
+   "note": "A Ramones-songbook night at the Fillmore with Berkeley's Street Eaters — bass, drums and two voices — opening. Nine o'clock. The hall's only date in the window.",
+   "id": "12-31-the-return-of-jackie-and-judy-with-street-eaters"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "horsegiirL with ali rq and Beverly Chills",
+   "venue": "Castro Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "sold out",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The German pig-masked rave project in a 1922 movie palace, which is a better joke than it has any right to be. Nine o'clock, sold out.",
+   "id": "12-31-horsegiirl-with-ali-rq-and-beverly-chills"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Studio 1425 NYE: Breakbot and Irfane",
+   "venue": "The Foundry SF",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Ed Banger's filter-disco pair live, with Never Dull, Goshfather and Starfari. Doors nine, 21+.",
+   "id": "12-31-studio-1425-nye-breakbot-and-irfane"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "BOOF x Dreamhouse: Naomi Smalls and Fashion",
+   "venue": "Public Works",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "medium",
+   "note": "Nine o'clock, two rooms, a long queer line-up — Jasmine Infiniti, Kochina Rude, Kyruh and others under Naomi Smalls. Public Works' own site fetched empty again this run; the bill comes from Songkick and the SF Standard.",
+   "id": "12-31-boof-x-dreamhouse-naomi-smalls-and-fashion"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "MOANY 2027",
+   "venue": "Regency Ballroom",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "medium",
+   "note": "The 23rd annual big-room countdown under the Scottish Rite ceiling, nine o'clock, balloon drop at midnight, a 360-degree stage this year. The Regency's JamBase mirror shows nothing in this window at all, so the date is from the SF Standard and the promoter's own listing.",
+   "id": "12-31-moany-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Dancing Queen: ABBA Glitter Disco NYE",
+   "venue": "The Great Northern",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "Nine until two, all ABBA, glitter supplied. A tribute night, but an honest one.",
+   "id": "12-31-dancing-queen-abba-glitter-disco-nye"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Bohemia NYE",
+   "venue": "San Francisco Mint",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert",
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Nine until quarter past three inside the 1874 Old Mint — vaults, granite and a sound system. The building opens for about four events a year and this is one of them.",
+   "id": "12-31-new-bohemia-nye"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve with Global P",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Nine o'clock in the Mission, off the DICE feed.",
+   "id": "12-31-new-years-eve-with-global-p"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Andre Nickatina",
+   "venue": "Neck of the Woods",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "hip-hop"
+   ],
+   "note": "Thirty years of Fillmore rap in a Clement Street room that holds a few hundred. Nine o'clock.",
+   "id": "12-31-andre-nickatina"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "16th & Mission Open Mic (without a Mic)",
+   "venue": "16th & Mission BART Plaza",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "21:00",
+   "outdoor": true,
+   "note": "Nine o'clock on the plaza, unamplified, free, and entirely unsanctioned. One of the two or three genuinely strange things happening tonight.",
+   "id": "12-31-16th-and-mission-open-mic-without-a-mic"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Y2K New Year's Eve Arcade and DJ Party",
+   "venue": "Emporium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$12",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "$12 presale with ten game tokens, nine until two. Listed twice on Funcheap under two titles; it is one party.",
+   "id": "12-31-y2k-new-years-eve-arcade-and-dj-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "A Very Purple NYE: Purple Rain and Sign o' the Times",
+   "venue": "Vogue Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$25",
+   "note": "Third year of the double feature in the Presidio Heights single-screen, $25, nine o'clock until two. Both films, in order, on New Year's Eve.",
+   "id": "12-31-a-very-purple-nye-purple-rain-and-sign-o-the-times"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve at Bruno's",
+   "venue": "Bruno's",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$23.18",
+   "confidence": "low",
+   "note": "Nine o'clock in the Mission, $23.18.",
+   "id": "12-31-new-years-eve-at-brunos"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve Rooftop Party at Kaiyō Rooftop",
+   "venue": "Kaiyō Rooftop",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "rooftop",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$100",
+   "outdoor": true,
+   "note": "Nine o'clock on a Marina roof, $100 general and $200 for a table. Outdoors on 31 December in San Francisco, which is a decision.",
+   "id": "12-31-new-years-eve-rooftop-party-at-kaiy-rooftop"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Inner Circle Dance Party",
+   "venue": "White Rabbit",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "free",
+   "start": "21:00",
+   "genre": [
+    "hip-hop"
+   ],
+   "note": "The standing Thursday, which happens to be New Year's Eve. Free with RSVP, nine o'clock.",
+   "id": "12-31-inner-circle-dance-party"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Midnight in the Conservatory",
+   "venue": "Terrene at 1 Hotel",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "21:00",
+   "confidence": "low",
+   "note": "Nine o'clock in the 1 Hotel's glasshouse room on Mission Street.",
+   "id": "12-31-midnight-in-the-conservatory"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Primus with MonoNeon",
+   "venue": "Fox Theater",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "indie and art rock",
+    "metal"
+   ],
+   "featured": true,
+   "note": "The New Year's Eve half of the two-night stand, with MonoNeon — Prince's last bassist, and a player who makes Claypool sound conventional — opening. Doors eight, show nine. The best-booked midnight in the East Bay by some distance.",
+   "id": "12-31-primus-with-mononeon"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Steel Pulse: Reggae Against Racism NYE",
+   "venue": "The UC Theatre",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$60",
+   "genre": [
+    "reggae"
+   ],
+   "note": "Handsworth's roots institution, fifty years in, with Bayonics and DJ Green B. Doors eight, show nine, $60 plus fees. All-ages, which on New Year's Eve is rare.",
+   "id": "12-31-steel-pulse-reggae-against-racism-nye"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Deorro",
+   "venue": "Warehouse",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Nine o'clock, big-room electro in San Jose.",
+   "id": "12-31-deorro"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Emo Night Tour",
+   "venue": "The Ritz",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "punk and hardcore"
+   ],
+   "confidence": "low",
+   "note": "Nine o'clock. The Ritz's own Live Nation page lists nothing before 8 January, so this comes from the sanjose.events resale feed alone — check before travelling.",
+   "id": "12-31-the-emo-night-tour"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Moe's Alley NYE Bash: Wooster and Mr. Bounceman",
+   "venue": "Moe's Alley",
+   "city": "Santa Cruz",
+   "geo": "outer",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$36.49",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "Nine o'clock, doors eight, $36.49. Funk and party-breaks in a 250-capacity room — the better of the two Santa Cruz midnights if you want a band rather than a countdown.",
+   "id": "12-31-moes-alley-nye-bash-wooster-and-mr-bounceman"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hot Buttered Rum NYE with Yoseff Tucker and the Bow Ties",
+   "venue": "Sweetwater Music Hall",
+   "city": "Mill Valley",
+   "geo": "outer",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "folk and americana"
+   ],
+   "note": "Twenty-five years of Bay Area newgrass in the Mill Valley room, doors eight, show nine, all ages. Over the Golden Gate, so the $10 toll is on the way home.",
+   "id": "12-31-hot-buttered-rum-nye-with-yoseff-tucker-and-the-bow-ties"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Snakehips",
+   "venue": "Audio",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:30",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The London duo's downtempo house, half nine at Audio.",
+   "id": "12-31-snakehips"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "New Year's Eve at Oasis",
+   "venue": "Oasis",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:30",
+   "note": "Half nine until two at the SoMa drag house — a floor show rather than a club night, which on this date is the distinction worth paying for.",
+   "id": "12-31-new-years-eve-at-oasis"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gatsby NYE 2027",
+   "venue": "PURE Nightclub",
+   "city": "Sunnyvale",
+   "geo": "south-bay",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:30",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Half nine, 21+, in Sunnyvale's one proper nightclub. Street parking is free after six and Caltrain Sunnyvale is six minutes' walk.",
+   "id": "12-31-gatsby-nye-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "A Gilded New Year's Eve with Molly Tuttle",
+   "venue": "The Guild Theatre",
+   "city": "Menlo Park",
+   "geo": "peninsula",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "21:30",
+   "genre": [
+    "folk and americana"
+   ],
+   "note": "Tuttle's second Guild date in ten days — flatpicking at a standard nobody else in bluegrass currently matches, now writing songs that justify it. Doors half eight, show half nine, and Caltrain Menlo Park is four minutes away.",
+   "id": "12-31-a-gilded-new-years-eve-with-molly-tuttle"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "SF Bay New Year's Eve Fireworks Cruise",
+   "venue": "Pier 43 1/2",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "21:45",
+   "price": "$179",
+   "outdoor": true,
+   "note": "Quarter to ten sailing with DJs and an open bar, $179 — the fireworks from the water rather than the Embarcadero crush.",
+   "id": "12-31-sf-bay-new-years-eve-fireworks-cruise"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Cimafunk (late set)",
+   "venue": "Miner Auditorium, SFJAZZ",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "22:30",
+   "genre": [
+    "latin and cumbia",
+    "soul and funk"
+   ],
+   "note": "The half ten set, which runs through midnight. The later show is the one to want.",
+   "id": "12-31-cimafunk-late-set"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Rocky Horror Picture Show with Shadow Cast",
+   "venue": "Balboa Theatre",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "23:30",
+   "note": "Half eleven at night in the Richmond, with a live shadow cast, so midnight happens somewhere around the Time Warp. Bring rice at your own risk.",
+   "id": "12-31-the-rocky-horror-picture-show-with-shadow-cast"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "San Francisco New Year's Eve Fireworks at Midnight",
+   "venue": "Embarcadero Plaza",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "23:59",
+   "outdoor": true,
+   "note": "Fifteen minutes of fireworks off two barges at 11.59, free, and the single most-attended thing in the Bay Area tonight. The Embarcadero closes to traffic and Muni runs late; walking north from Folsom beats anything with wheels.",
+   "id": "12-31-san-francisco-new-years-eve-fireworks-at-midnight"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Above & Beyond: 40 Years of 1015",
+   "venue": "1015 Folsom",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The trance trio marking four decades of the Folsom Street building, with Jody Wisternoff. No time published on the venue's own page.",
+   "id": "12-31-above-and-beyond-40-years-of-1015"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ILLENIUM",
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Night two of three in the Civic. No time published by any route this run.",
+   "id": "12-31-illenium"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "JSTJR with Dani Thorne and Water Spirit",
+   "venue": "The Midway",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Global club and moombahton in the Dogpatch warehouse. The Midway runs four nights across this window and parking there is the easiest of any club in the city.",
+   "id": "12-31-jstjr-with-dani-thorne-and-water-spirit"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "R&B Only Live",
+   "venue": "August Hall",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "The singalong franchise, billed here as a two-day festival running into New Year's Day. No times published.",
+   "id": "12-31-r-and-b-only-live"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "The Setup",
+   "venue": "The Lost Church",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "confidence": "low",
+   "note": "New Year's Eve at the 50-seat Lost Church. The venue lists the show twice and publishes no time or price for either.",
+   "id": "12-31-the-setup"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "DJ Weapon with SUGA and Bruce Parker",
+   "venue": "447 Minna Street",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "SoMa warehouse party at 447 Minna. No time or price published.",
+   "id": "12-31-dj-weapon-with-suga-and-bruce-parker"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kat Robichaud",
+   "venue": "The Palace Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert",
+    "theater"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "genre": [
+    "indie and art rock"
+   ],
+   "confidence": "low",
+   "note": "The Misfit Cabaret host's own New Year's Eve, which usually means glitter, a band and a horror-movie structure. Time not published.",
+   "id": "12-31-kat-robichaud"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Pepe y Su Orquesta",
+   "venue": "Cigar Bar & Grill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "outdoor": true,
+   "confidence": "low",
+   "note": "Live salsa in the courtyard off Montgomery, which is heated and covered and better than it sounds in December.",
+   "id": "12-31-pepe-y-su-orquesta"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Sarah De Warren",
+   "venue": "Halcyon",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "Vocal trance at Halcyon, one of four nights the room runs this week.",
+   "id": "12-31-sarah-de-warren"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Photosynthesis Light Show",
+   "venue": "Conservatory of Flowers",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "outdoor": true,
+   "note": "A projection mapped onto the 1879 glasshouse, starting half an hour after sunset and running about thirty minutes. Free, nightly, and almost nobody knows it is on.",
+   "id": "12-31-photosynthesis-light-show"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Ritmos Tropicosmos and Combo Tezeta",
+   "venue": "Thee Stork Club",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia",
+    "world and traditional"
+   ],
+   "confidence": "medium",
+   "note": "Cumbia and Ethio-jazz on one bill with DJ Nadie, in a bar that has been on Telegraph since 1948. The venue's own calendar fetched empty this run; the bill is from its JamBase mirror and Songkick.",
+   "id": "12-31-ritmos-tropicosmos-and-combo-tezeta"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Fleetwood Macramé",
+   "venue": "Ivy Room",
+   "city": "Albany",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "Second night, New Year's Eve. A tribute act in a 150-capacity room, which is the correct scale for one.",
+   "id": "12-31-fleetwood-macram"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Mustache Harbor",
+   "venue": "Cornerstone",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "genre": [
+    "tribute and legacy acts"
+   ],
+   "note": "Yacht rock, played straight, in a Shattuck beer hall. Listed for completeness.",
+   "id": "12-31-mustache-harbor"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Alta Autoridad and Komander",
+   "venue": "Just Dance Ballroom",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "confidence": "low",
+   "note": "Regional Mexican on New Year's Eve in an East Oakland ballroom. No time published.",
+   "id": "12-31-alta-autoridad-and-komander"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Banda La Fantastica and Banda Troyana",
+   "venue": "El Rancho de Concord",
+   "city": "Concord",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "confidence": "low",
+   "note": "Two bandas on one New Year's Eve bill. No time published.",
+   "id": "12-31-banda-la-fantastica-and-banda-troyana"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Aire Redtree, San Quinn, LiL MC and Carly D",
+   "venue": "Train Station Restaurant & Lounge",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "hip-hop"
+   ],
+   "confidence": "low",
+   "note": "A Bay rap bill with Skunk Funk and Al Bundi, from Songkick's sweep and nowhere else. No time.",
+   "id": "12-31-aire-redtree-san-quinn-lil-mc-and-carly-d"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Johnny Steele",
+   "venue": "Historic BAL Theatre",
+   "city": "San Leandro",
+   "geo": "east-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "confidence": "low",
+   "note": "Four decades of Bay Area stand-up in a restored 1946 San Leandro cinema. San Leandro is not in the brief's region lists; filed east-bay by proximity.",
+   "id": "12-31-johnny-steele"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Con Funk Shun",
+   "venue": "San Ramon Marriott",
+   "city": "San Ramon",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "genre": [
+    "soul and funk"
+   ],
+   "confidence": "low",
+   "note": "Vallejo's own, 1970s funk survivors, in a hotel ballroom — which is where that circuit plays now. San Ramon is not in the brief's region lists; filed east-bay by proximity.",
+   "id": "12-31-con-funk-shun"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Banda Toro",
+   "venue": "El Nuevo Rodeo San José",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "confidence": "low",
+   "note": "New Year's Eve banda in San Jose. No time published.",
+   "id": "12-31-banda-toro"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Esentrik with R-Cade",
+   "venue": "SP2 Communal Bar + Restaurant",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "DJs in the San Pedro Square room. No time published.",
+   "id": "12-31-esentrik-with-r-cade"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "DJ Mario, Julio Bravo and DJ Arnold",
+   "venue": "Crowne Plaza Foster City-San Mateo",
+   "city": "Foster City",
+   "geo": "peninsula",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "confidence": "low",
+   "note": "Salsa and cumbia in a Foster City hotel ballroom — Julio Bravo has been running Bay Area salsa nights for thirty years. No time published.",
+   "id": "12-31-dj-mario-julio-bravo-and-dj-arnold"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Breakfast of Champions Block Party and It's a New Day",
+   "venue": "The Great Northern",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert",
+    "festival"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "04:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Four in the morning until ten at night: Doc Martin, Horse Meat Disco, Dubtribe Sound System, David Harness, Justin Martin, DJ Minx and twenty more across the day. Twenty-two years of this, and it is the actual centre of the Bay Area's New Year.",
+   "id": "01-01-breakfast-of-champions-block-party-and-its-a-new-day"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New Year's Day Sunrise Street Festival 2027",
+   "venue": "BuzzWorks",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "concert"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "06:00",
+   "outdoor": true,
+   "note": "Six in the morning in SoMa, free, 21+. A sunrise party for people who never went home, which is a specific and defensible San Francisco tradition.",
+   "id": "01-01-new-years-day-sunrise-street-festival-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Free Admission Day at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "07:30",
+   "outdoor": true,
+   "featured": true,
+   "note": "Half seven in the morning until four in the afternoon, free to everyone, no ticket. Fifty-five acres of Golden Gate Park with the magnolias starting and nobody in them. The best free thing in the Bay Area today by a wide margin.",
+   "id": "01-01-free-admission-day-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Japanese Tea Garden Free Admission Hour",
+   "venue": "Japanese Tea Garden, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "09:00",
+   "outdoor": true,
+   "note": "Free nine to ten on New Year's Day, and the Botanical Garden next door is free all day — do both.",
+   "id": "01-01-japanese-tea-garden-free-admission-hour"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Seven Free Guided Walking Tours of San Francisco",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "09:30",
+   "outdoor": true,
+   "note": "City Guides run seven tours on New Year's Day from half nine, free, donations welcome.",
+   "id": "01-01-seven-free-guided-walking-tours-of-san-francisco"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New Year's Day Holiday Ice Skating at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$22",
+   "outdoor": true,
+   "note": "From ten, $22 with skates.",
+   "id": "01-01-new-years-day-holiday-ice-skating-at-union-square"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Free First Fridays at the San Mateo County History Museum",
+   "venue": "San Mateo County History Museum",
+   "city": "Redwood City",
+   "geo": "peninsula",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free",
+   "start": "10:00",
+   "note": "Free all day in the 1910 courthouse on Courthouse Square — the dome alone is worth the walk from Caltrain.",
+   "id": "01-01-free-first-fridays-at-the-san-mateo-county-history-museum"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten until half three on New Year's Day.",
+   "id": "01-01-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "14th Annual First Day Hikes at Jack London State Historic Park",
+   "venue": "Jack London State Historic Park",
+   "city": "Glen Ellen",
+   "geo": "outer",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "10:00",
+   "price": "$15",
+   "outdoor": true,
+   "note": "Ten o'clock, $15 with the park entry fee waived — guided walks to the Wolf House ruins and the cottage. Glen Ellen is not in the brief's region lists; filed outer by proximity.",
+   "id": "01-01-14th-annual-first-day-hikes-at-jack-london-state-historic-park"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "2027 New Year's Day Ocean Beach Plunge and World Naked Bike Ride",
+   "venue": "Ocean Beach",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "sports"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "10:30",
+   "outdoor": true,
+   "featured": true,
+   "note": "Half ten at the Great Highway and Taraval: into the Pacific, then onto a bicycle, wearing as little as the day allows. Free, unorganised, and the single most San Francisco hour of the year. Plunge depends on the surf.",
+   "id": "01-01-2027-new-years-day-ocean-beach-plunge-and-world-naked-bike-ride"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Free New Year's Day Sand Art-Making at Ocean Beach",
+   "venue": "Ocean Beach",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "festival"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven o'clock below the old Cliff House — large-scale raked sand drawing, free, $2 donation asked. Goes with the tide.",
+   "id": "01-01-free-new-years-day-sand-art-making-at-ocean-beach"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "2027 New Year's Day Hatsumode Shrine Visit",
+   "venue": "Konko Church of San Francisco",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "festival"
+   ],
+   "venue_type": "church",
+   "cost": "free",
+   "start": "11:00",
+   "note": "Eleven o'clock: the first shrine visit of the year, at the Konko church in Japantown. Free and open to anyone.",
+   "id": "01-01-2027-new-years-day-hatsumode-shrine-visit"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pay-What-You-Can Taco Day",
+   "venue": "Tato",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "food"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "11:00",
+   "price": "pay what you can",
+   "note": "The Bayview taqueria's standing Friday — pay nothing or pay ten dollars, from eleven.",
+   "id": "01-01-pay-what-you-can-taco-day"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Lower Haight Social Club",
+   "venue": "Peacock Lounge",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "11:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Eleven in the morning, free, all ages, in a Lower Haight dive. A daytime record party on New Year's Day is a sensible invention.",
+   "id": "01-01-lower-haight-social-club"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Filoli Unwrapped",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Eleven to noon inside the house.",
+   "id": "01-01-filoli-unwrapped"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New Year's Day at Christmas in the Park",
+   "venue": "Plaza de César Chávez",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "festival",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Noon until eleven, free, donations accepted. Two days left before it comes down.",
+   "id": "01-01-new-years-day-at-christmas-in-the-park"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "San Jose Sharks vs Philadelphia Flyers",
+   "venue": "SAP Center",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "arena",
+   "cost": "ticketed",
+   "start": "13:00",
+   "note": "One o'clock on New Year's Day at the Shark Tank — an afternoon game, which makes it the easiest Sharks fixture of the season to combine with anything else.",
+   "id": "01-01-san-jose-sharks-vs-philadelphia-flyers"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "14:00",
+   "note": "The sixth principle, two until five. Free with RSVP.",
+   "id": "01-01-sfs-20th-annual-city-wide-kwanzaa-celebration"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Polar Bear Ice Skate at Union Square",
+   "venue": "Holiday Ice Rink, Union Square",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor",
+    "sports"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "14:30",
+   "price": "free to watch / $30",
+   "outdoor": true,
+   "note": "Half two: a costumed plunge-adjacent skate, free to watch from the rail, $30 to be in it.",
+   "id": "01-01-polar-bear-ice-skate-at-union-square"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "That Day, On the Beach (New Restoration)",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "15:00",
+   "note": "Edward Yang's 1983 debut, two and a half hours of Taipei middle-class disquiet, newly restored. Three o'clock on New Year's Day is the correct time to watch it.",
+   "id": "01-01-that-day-on-the-beach-new-restoration"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Free SF Chamber Orchestra Concert on New Year's Day",
+   "venue": "First United Methodist Church",
+   "city": "Palo Alto",
+   "geo": "peninsula",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "church",
+   "cost": "free",
+   "start": "15:00",
+   "genre": [
+    "classical and opera"
+   ],
+   "note": "Three o'clock in Palo Alto, free, no ticket required — supporting members seated from two, general admission from 2.45. The third and last free airing of the Rising Stars programme.",
+   "id": "01-01-free-sf-chamber-orchestra-concert-on-new-years-day"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten.",
+   "id": "01-01-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "North Beach First Fridays Art Crawl",
+   "venue": "North Beach",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "17:00",
+   "outdoor": true,
+   "confidence": "medium",
+   "note": "Five o'clock, free, galleries and bars along Grant and Columbus. First Friday falls on New Year's Day, so expect a thinner crawl than usual.",
+   "id": "01-01-north-beach-first-fridays-art-crawl"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "Timed entry from five. Two nights left.",
+   "id": "01-01-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Oakland First Fridays Street Festival",
+   "venue": "Telegraph Avenue at 27th",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "festival",
+    "market"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "17:00",
+   "outdoor": true,
+   "confidence": "low",
+   "note": "Five until half nine on Telegraph, free. LOW CONFIDENCE: the organisers cancelled November for funding and their site still lists the next date as TBD, while Funcheap carries this one. Check before travelling.",
+   "id": "01-01-oakland-first-fridays-street-festival"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "inStudio: The Distance Between — Traveling Beyond Count Time",
+   "venue": "inStudio",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "17:00",
+   "note": "Opens on First Friday and runs to 6 May: work made inside and after incarceration, with Empowerment Avenue, on 25th Street. Free.",
+   "id": "01-01-instudio-the-distance-between-traveling-beyond-count-time"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "South First Fridays Art Walk",
+   "venue": "SoFA District",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "museum",
+    "market"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "17:00",
+   "outdoor": true,
+   "confidence": "low",
+   "note": "Five o'clock in the SoFA District, free. Funcheap's own listing notes the January walk is typically cancelled for the holidays — confirm before driving down.",
+   "id": "01-01-south-first-fridays-art-walk"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Garden d'Lights Themed Night: Disco Night",
+   "venue": "Ruth Bancroft Garden",
+   "city": "Walnut Creek",
+   "geo": "east-bay",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:30",
+   "outdoor": true,
+   "note": "Half five until half seven in the dry garden, with a disco theme and the succulents lit from below. The first of the January themed nights.",
+   "id": "01-01-garden-dlights-themed-night-disco-night"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Union Square's Great Holiday Tree: Final Night",
+   "venue": "Union Square Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "18:00",
+   "outdoor": true,
+   "note": "Last night the tree is lit, six o'clock, free.",
+   "id": "01-01-union-squares-great-holiday-tree-final-night"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Oakland Art Murmur First Friday Art Walk",
+   "venue": "Broadway at Telegraph",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "museum",
+    "market"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "18:00",
+   "confidence": "low",
+   "note": "Six until nine in the KONO and Uptown galleries, free. LOW CONFIDENCE: Art Murmur's own calendar lists no walk on 1 January and only an ongoing inStudio exhibition. The galleries that do open keep their own hours.",
+   "id": "01-01-oakland-art-murmur-first-friday-art-walk"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "2026 Sundance Film Festival Short Film Tour",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "18:25",
+   "note": "Seven shorts from last year's Sundance, 6.25pm. Repeats on Saturday at eight.",
+   "id": "01-01-2026-sundance-film-festival-short-film-tour"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Rush Hour Comedy Night",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "note": "Seven o'clock, free with RSVP — a showcase built around Black and Asian comics working the city.",
+   "id": "01-01-rush-hour-comedy-night"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "HellaSecret Crazy Funny Asians Comedy Showcase",
+   "venue": "Secret San Francisco location",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "19:00",
+   "note": "Seven o'clock, free tickets by RSVP, address on booking, $5–10 donation suggested.",
+   "id": "01-01-hellasecret-crazy-funny-asians-comedy-showcase"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Trevor Wallace",
+   "venue": "San Jose Improv",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "note": "Half seven and quarter to ten. Almost sold out across the weekend.",
+   "id": "01-01-trevor-wallace"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "The Stoner Comedy Jam",
+   "venue": "Moe Greens",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "free",
+   "start": "20:00",
+   "note": "Eight o'clock in the downtown consumption lounge, free with RSVP, 21+, one-item minimum.",
+   "id": "01-01-the-stoner-comedy-jam"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Boof: New Years Day",
+   "venue": "The Foundry SF",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Doors eight — the daytime-adjacent half of the BOOF crew's New Year double.",
+   "id": "01-01-boof-new-years-day"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Nekron 99, Uromastyx and Nomezee",
+   "venue": "Hotel Utah Saloon",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$10",
+   "genre": [
+    "experimental and improv",
+    "indie and art rock"
+   ],
+   "note": "A night of alternative and experimental in the 1908 saloon on Fourth Street, eight o'clock, $10, 21+. The cheapest live music of the New Year.",
+   "id": "01-01-nekron-99-uromastyx-and-nomezee"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ILLENIUM",
+   "venue": "Bill Graham Civic Auditorium",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "20:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "medium",
+   "note": "Third and final Civic night. The SF Standard gives eight o'clock; Songkick gives no time.",
+   "id": "01-01-illenium"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "San Francisco Bike Party: First Fridays",
+   "venue": "Secret San Francisco location",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "sports",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "20:00",
+   "outdoor": true,
+   "note": "Eight o'clock, free, start point announced the week of the ride. First Friday of the year, on a public holiday, with empty streets — the best conditions it gets.",
+   "id": "01-01-san-francisco-bike-party-first-fridays"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Oakland Critical Mass: First Friday",
+   "venue": "Frank H. Ogawa Plaza",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "sports",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "20:00",
+   "outdoor": true,
+   "note": "Eight o'clock from the plaza outside City Hall, free, no route announced in advance.",
+   "id": "01-01-oakland-critical-mass-first-friday"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Sweet Sensations",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "DJs Ochenta, Maryzelle, Juicy Stemz, Funky Bubble and Doemi, nine o'clock, off the DICE feed.",
+   "id": "01-01-sweet-sensations"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pillow Talk with DJ Yerstrooly",
+   "venue": "Make-Out Room",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "22:00",
+   "price": "$10",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Ten o'clock, $10, in the Mission.",
+   "id": "01-01-pillow-talk-with-dj-yerstrooly"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Madeon",
+   "venue": "The Midway",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The French producer's live show in the Dogpatch warehouse, one of two Midway bookings tonight.",
+   "id": "01-01-madeon"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Synova and Orno",
+   "venue": "The Midway",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "The second room at the Midway tonight. No time published.",
+   "id": "01-01-synova-and-orno"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "AYYBO",
+   "venue": "1015 Folsom",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "House on New Year's night at 1015. No time on the venue's page.",
+   "id": "01-01-ayybo"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Beltran",
+   "venue": "Pier 48",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Night three of Club Darc in Shed A.",
+   "id": "01-01-beltran"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "SOSA (UK)",
+   "venue": "Audio",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "UK garage and bass at Audio.",
+   "id": "01-01-sosa-uk"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Paolo Ferrara",
+   "venue": "Halcyon",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "Halcyon's New Year's Day booking.",
+   "id": "01-01-paolo-ferrara"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Nino Msk",
+   "venue": "Casements Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "Mission bar, no cover published.",
+   "id": "01-01-nino-msk"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Shake and Pop with Max Cowan",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Madrone's New Year's Day dance floor. No cover published.",
+   "id": "01-01-shake-and-pop-with-max-cowan"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Sunrise Street Fest 2027",
+   "venue": "Butter",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "festival",
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "A two-day run at the SoMa trailer bar with Mr V on the first day.",
+   "id": "01-01-sunrise-street-fest-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Mike Dillon and Punkadelick",
+   "venue": "Ivy Room",
+   "city": "Albany",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "experimental and improv",
+    "jazz"
+   ],
+   "note": "Vibraphone and percussion out of New Orleans by way of the Dead Kennedys' touring circuit — jazz instruments played with punk manners. The Ivy Room's best booking of the week.",
+   "id": "01-01-mike-dillon-and-punkadelick"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Mr V",
+   "venue": "Cardiff & Cocktails",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "New York house veteran in a San Jose cocktail bar, which is an odd and welcome booking. No time published.",
+   "id": "01-01-mr-v"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Free Admission Day at the Santa Cruz Museum of Natural History",
+   "venue": "Santa Cruz Museum of Natural History",
+   "city": "Santa Cruz",
+   "geo": "outer",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free",
+   "note": "Free all day in the Seabright museum with the stone whale outside it. A small, good collection and a reason to be in Santa Cruz on a holiday morning.",
+   "id": "01-01-free-admission-day-at-the-santa-cruz-museum-of-natural-history"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "New Year's 2027 Free Guided Walking Tour Weekend",
+   "venue": "Citywide",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "09:30",
+   "outdoor": true,
+   "note": "City Guides run 49 free tours across the weekend, half nine onward. Donations welcome, no booking.",
+   "id": "01-02-new-years-2027-free-guided-walking-tour-weekend"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Free de Young Museum Day for Bay Area Residents",
+   "venue": "de Young Museum, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free-ticketed",
+   "start": "09:30",
+   "confidence": "medium",
+   "note": "Free to Bay Area residents with ID, timed tickets required. famsf.org answers a plain fetch with a bot challenge, so this is read off Funcheap rather than the museum.",
+   "id": "01-02-free-de-young-museum-day-for-bay-area-residents"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Free Legion of Honor Museum Day for Bay Area Residents",
+   "venue": "Legion of Honor",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free-ticketed",
+   "start": "09:30",
+   "confidence": "medium",
+   "note": "Same museum group, same free Saturday, timed tickets. Lincoln Park in January, with the Rodins and nobody else there.",
+   "id": "01-02-free-legion-of-honor-museum-day-for-bay-area-residents"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "San Francisco's 12ft Sugar Castle: Final Day",
+   "venue": "The Westin St. Francis",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "10:00",
+   "note": "Last day to look at two tonnes of sugar. Free, from ten.",
+   "id": "01-02-san-franciscos-12ft-sugar-castle-final-day"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten until half three.",
+   "id": "01-02-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Walking Tour: Ferry Building",
+   "venue": "Ferry Building",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "10:30",
+   "outdoor": true,
+   "note": "Half ten from the Ferry Building, free.",
+   "id": "01-02-walking-tour-ferry-building"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Filoli Unwrapped",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Eleven to noon.",
+   "id": "01-02-filoli-unwrapped"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Dread Scott: The Body Politic",
+   "venue": "Yerba Buena Center for the Arts",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Scott's first major Bay Area survey — the flag works, the slave-rebellion reenactment film, three decades of making the state uncomfortable. Up until 31 January; galleries eleven to five, and free on Wednesdays.",
+   "id": "01-02-dread-scott-the-body-politic"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Rael San Fratello: Prototypes and Provocations",
+   "venue": "Yerba Buena Center for the Arts",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Ronald Rael and Virginia San Fratello's border architecture — the pink seesaws through the Juárez fence among them — as objects rather than photographs. Until 31 January.",
+   "id": "01-02-rael-san-fratello-prototypes-and-provocations"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Nike Missile Site Open House and Storytelling",
+   "venue": "Nike Missile Site",
+   "city": "Sausalito",
+   "geo": "outer",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "12:30",
+   "outdoor": true,
+   "note": "Half twelve in the Marin Headlands: the only restored Cold War Nike Hercules missile site in the country, opened by the veterans who served on it. Free, and the radar and the launch elevator both still work.",
+   "id": "01-02-nike-missile-site-open-house-and-storytelling"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Bitter Christmas",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "13:00",
+   "note": "One o'clock, part of the Roxie's In the Mood for Almodóvar series.",
+   "id": "01-02-bitter-christmas"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Santa Clara Broncos Women's Basketball vs Portland",
+   "venue": "Leavey Event Center",
+   "city": "Santa Clara",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "civic",
+   "cost": "ticketed",
+   "start": "13:00",
+   "note": "One o'clock, West Coast Conference opener, on campus.",
+   "id": "01-02-santa-clara-broncos-womens-basketball-vs-portland"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Strings of Tomorrow: Free Youth Guzheng Concert",
+   "venue": "Great Star Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "free",
+   "start": "14:00",
+   "genre": [
+    "world and traditional"
+   ],
+   "note": "Two o'clock, free with RSVP: young guzheng players on the stage of a 1925 Chinatown opera house. The most unusual free hour of the weekend.",
+   "id": "01-02-strings-of-tomorrow-free-youth-guzheng-concert"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Mercury 20 at 20: Panel Discussion",
+   "venue": "Mercury 20 Gallery",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "start": "14:00",
+   "note": "Two until four, free: twenty years of an artist-run co-operative on 25th Street, discussed by the artists who ran it. Final day of the anniversary show.",
+   "id": "01-02-mercury-20-at-20-panel-discussion"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Walking Tour: Bar and Cocktail History",
+   "venue": "The Landing at Leidesdorff",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "14:30",
+   "outdoor": true,
+   "note": "Half two, free, from the Leidesdorff alley — the Barbary Coast's drinking history where it happened.",
+   "id": "01-02-walking-tour-bar-and-cocktail-history"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "San Jose Barracuda vs Colorado Eagles",
+   "venue": "Tech CU Arena",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "arena",
+   "cost": "ticketed",
+   "start": "15:00",
+   "note": "Three o'clock AHL hockey next door to the SAP Center — cheaper, closer to the ice, and an hour before the Sharks drop the puck. Doing both is possible and slightly mad.",
+   "id": "01-02-san-jose-barracuda-vs-colorado-eagles"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "San Jose Sharks vs Toronto Maple Leafs",
+   "venue": "SAP Center",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "arena",
+   "cost": "ticketed",
+   "start": "16:00",
+   "note": "Four o'clock, and the Leafs always bring half the building with them.",
+   "id": "01-02-san-jose-sharks-vs-toronto-maple-leafs"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten.",
+   "id": "01-02-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Lightscape at the San Francisco Botanical Garden",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "Penultimate night, timed entry from five.",
+   "id": "01-02-lightscape-at-the-san-francisco-botanical-garden"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Zhang Yimou's Raise the Red Lantern (4K Restoration)",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "17:20",
+   "note": "Twenty past five, co-presented with the Bay Area Chinese Culture Salon. Gong Li in the 1991 film that made her, restored.",
+   "id": "01-02-zhang-yimous-raise-the-red-lantern-4k-restoration"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Crazy Funny Asians Free Comedy Showcase",
+   "venue": "The Function",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "19:00",
+   "note": "Seven o'clock, free with RSVP, $25 at the door.",
+   "id": "01-02-crazy-funny-asians-free-comedy-showcase"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "HellaSecret Desi Comedy Night",
+   "venue": "Secret San Francisco location",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "19:00",
+   "note": "Seven and nine, free for the first hundred RSVPs, $25 at the door, address on booking.",
+   "id": "01-02-hellasecret-desi-comedy-night"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Greyhound and P.O.S with Godstomper",
+   "venue": "Great American Music Hall",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "concert-hall",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$15",
+   "genre": [
+    "punk and hardcore",
+    "hip-hop"
+   ],
+   "note": "Fifteen dollars for five bands: Minneapolis rapper P.O.S, Greyhound, Civic Joy Fucks, Blood Compact and Bay Area powerviolence survivors Godstomper. Doors seven, show half seven. The best value of the week.",
+   "id": "01-02-greyhound-and-p-o-s-with-godstomper"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Noel Jewkes' Legato Express",
+   "venue": "Bird & Beckett Books & Records",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$35",
+   "genre": [
+    "jazz"
+   ],
+   "note": "A jazz septet in a Glen Park bookshop, half seven, $35. Jewkes has played reeds in this city for sixty years and the septet writing is the point.",
+   "id": "01-02-noel-jewkes-legato-express"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Pacific Mambo Orchestra",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:30",
+   "price": "$36–65",
+   "genre": [
+    "latin and cumbia",
+    "jazz"
+   ],
+   "note": "The Grammy-winning twenty-piece, half seven and half nine, $36–65. Big-band mambo played by people who grew up on it, in a room small enough to feel the brass.",
+   "id": "01-02-pacific-mambo-orchestra"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Four Tet with Hagop Tchaparian",
+   "venue": "Pier 48",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "$84.82",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Kieran Hebden closing out Club Darc's four nights on the pier, eight o'clock, $84.82. He has been doing this for 25 years and it still does not sound like anyone else.",
+   "id": "01-02-four-tet-with-hagop-tchaparian"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "DJ Huffy and D Unico",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "20:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Eight o'clock, off the DICE feed.",
+   "id": "01-02-dj-huffy-and-d-unico"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Puff Puff Laugh",
+   "venue": "Moe Greens",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "free",
+   "start": "20:00",
+   "note": "Eight o'clock, free with RSVP, 21+.",
+   "id": "01-02-puff-puff-laugh"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "2026 Sundance Film Festival Short Film Tour",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "20:00",
+   "note": "Eight o'clock, the second of two showings.",
+   "id": "01-02-2026-sundance-film-festival-short-film-tour"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "The Dirty Dozen Brass Band: 50th Anniversary",
+   "venue": "The Chapel",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "20:30",
+   "price": "$40–45",
+   "genre": [
+    "jazz",
+    "soul and funk"
+   ],
+   "note": "Fifty years of the band that put bebop and funk into a New Orleans second line and changed what a brass band could be. Doors half seven, show half eight, $40–45, all ages.",
+   "id": "01-02-the-dirty-dozen-brass-band-50th-anniversary"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "SHĀHERI with BOLERO!",
+   "venue": "The Independent",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "world and traditional",
+    "pop and k-pop"
+   ],
+   "note": "Nine o'clock at the Independent. SHĀHERI works a Persian-diaspora pop sound; BOLERO! open.",
+   "id": "01-02-sh-heri-with-bolero"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Dance… 4 U: Slayyyter x Charli XCX Night",
+   "venue": "Rickshaw Stop",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$12–25",
+   "genre": [
+    "pop and k-pop",
+    "electronic and club"
+   ],
+   "note": "Hyperpop all night at the Rickshaw, nine o'clock, $12 advance. Cheap, loud, and the room for it.",
+   "id": "01-02-dance-4-u-slayyyter-x-charli-xcx-night"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "First Bloom 2027",
+   "venue": "The Foundry SF",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Sound Garden Events' first party of the year, doors nine.",
+   "id": "01-02-first-bloom-2027"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "NYE Do-Over: Bootie Mashup",
+   "venue": "Cat Club",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "21:00",
+   "price": "$10",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Bootie has been mashing records up in this building since 2003 and does the countdown again for anyone who missed it. Nine o'clock, $10 advance.",
+   "id": "01-02-nye-do-over-bootie-mashup"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Sweater Funk Dance Party",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "22:00",
+   "genre": [
+    "soul and funk"
+   ],
+   "note": "Fifteen years of modern-soul and boogie 45s, ten o'clock. One of the longest-running DJ residencies in the city and still the best-dressed room in the Mission.",
+   "id": "01-02-sweater-funk-dance-party"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Sexyy Red",
+   "venue": "PURE Nightclub",
+   "city": "Sunnyvale",
+   "geo": "south-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "22:00",
+   "genre": [
+    "hip-hop"
+   ],
+   "note": "Ten o'clock in Sunnyvale — a genuine chart rapper in a suburban nightclub, which is not a South Bay booking that happens often.",
+   "id": "01-02-sexyy-red"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Fresh Start with Teletech 2027",
+   "venue": "Pier 80",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert",
+    "festival"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "The hard-techno end of the New Year weekend in the Pier 80 warehouse — Eli Brown, I Hate Models, Nico Moreno, KLOUD, TDJ. No time published.",
+   "id": "01-02-fresh-start-with-teletech-2027"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "afterPRTY",
+   "venue": "Monarch",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "Downstairs at Monarch on Sixth Street.",
+   "id": "01-02-afterprty"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Marco Strous",
+   "venue": "Audio",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "House at Audio. No time published.",
+   "id": "01-02-marco-strous"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Oliver Smith",
+   "venue": "Halcyon",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "Trance at Halcyon.",
+   "id": "01-02-oliver-smith"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Nino Msk",
+   "venue": "Persona",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "free",
+   "genre": [
+    "electronic and club"
+   ],
+   "confidence": "low",
+   "note": "The fourth Nino Msk booking of the week, this one in the Tenderloin.",
+   "id": "01-02-nino-msk"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Madrone x Gamescape Monthly Game Night and Pop Life",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "note": "Board games early from Gamescape, then Pop Life's dance floor. Free.",
+   "id": "01-02-madrone-x-gamescape-monthly-game-night-and-pop-life"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Photosynthesis Light Show",
+   "venue": "Conservatory of Flowers",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "outdoor": true,
+   "note": "Free projection on the glasshouse, half an hour after sunset, about thirty minutes long.",
+   "id": "01-02-photosynthesis-light-show"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Big Von",
+   "venue": "Mushin 2.0",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "hip-hop"
+   ],
+   "confidence": "low",
+   "note": "The Bay radio DJ in an Oakland room. No time published.",
+   "id": "01-02-big-von"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Trevor Wallace",
+   "venue": "San Jose Improv",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "confidence": "medium",
+   "note": "Two shows on the Saturday of a sold-out run.",
+   "id": "01-02-trevor-wallace"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "2027 New Year 5K Race and Kids Half-Mile Run",
+   "venue": "Polo Field, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "sports",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "09:00",
+   "price": "$10",
+   "outdoor": true,
+   "note": "Nine o'clock on the Polo Field, $10 adults, $3 teens, free under 13, and the children's half-mile is free. Flat, fast and over by half ten.",
+   "id": "01-03-2027-new-year-5k-race-and-kids-half-mile-run"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Fort Mason Center Farmers Market",
+   "venue": "Fort Mason Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "market",
+    "food"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "09:30",
+   "outdoor": true,
+   "note": "Half nine until half one on the Fort Mason campus. Free to walk through, and the Guardhouse gallery show runs alongside it until 24 January.",
+   "id": "01-03-fort-mason-center-farmers-market"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Lower Nob Hill Weekly Cleanup",
+   "venue": "Lower Nob Hill",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "09:45",
+   "outdoor": true,
+   "note": "Quarter to ten from 1191 Pine Street, with lunch afterwards for whoever turns up. Free.",
+   "id": "01-03-lower-nob-hill-weekly-cleanup"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Asian Art Museum Free First Sunday",
+   "venue": "Asian Art Museum",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free",
+   "start": "10:00",
+   "note": "Free all day, ten until five. Ha Chong-Hyun's retrospective and Vishnu's Cosmic Ocean are both up; Garuda in Bali and the Bamboo Art Prize close tomorrow, so this is effectively their last day.",
+   "id": "01-03-asian-art-museum-free-first-sunday"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Holidays at Filoli: Daytime",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "10:00",
+   "outdoor": true,
+   "note": "Ten until half three.",
+   "id": "01-03-holidays-at-filoli-daytime"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Castro Art Mart Mini Block Party",
+   "venue": "Market and Noe",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "market"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven until five on Noe Street, free — makers and small presses, first Sunday of the month.",
+   "id": "01-03-castro-art-mart-mini-block-party"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Lindy in the Park",
+   "venue": "JFK Drive, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "dance",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven until two on JFK Drive, free, with a beginners' lesson at the start. Thirty-three years of Sunday swing dancing on the tarmac. Rain cancels.",
+   "id": "01-03-lindy-in-the-park"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Walking Tour: 1850s San Francisco, Paris of the Pacific",
+   "venue": "Transamerica Pyramid Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "11:00",
+   "outdoor": true,
+   "note": "Eleven o'clock, free.",
+   "id": "01-03-walking-tour-1850s-san-francisco-paris-of-the-pacific"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Oakland Museum of California Free First Sunday",
+   "venue": "Oakland Museum of California",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "free",
+   "start": "11:00",
+   "confidence": "medium",
+   "note": "Eleven until five, free, $6 more for the special exhibitions. museumca.org answered 403 to this run again, so the date is off Funcheap and the current shows could not be read.",
+   "id": "01-03-oakland-museum-of-california-free-first-sunday"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Filoli Unwrapped",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "talk",
+    "museum"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Eleven to noon.",
+   "id": "01-03-filoli-unwrapped"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "GaHee Park: Behind the Curtain — Final Day",
+   "venue": "Yerba Buena Center for the Arts",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "museum",
+   "cost": "ticketed",
+   "start": "11:00",
+   "note": "Closing day of Park's paintings of domestic menace — interiors in which something has either just happened or is about to. Eleven to five.",
+   "id": "01-03-gahee-park-behind-the-curtain-final-day"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Free Oakland Up Market",
+   "venue": "Free Oakland Up",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "market"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Noon until four: everything outdoors is free, one indoor item free per person, the rest by donation. A genuine free store rather than a flea market.",
+   "id": "01-03-free-oakland-up-market"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "San Jose's Christmas in the Park: Final Day",
+   "venue": "Plaza de César Chávez",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "festival",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "12:00",
+   "outdoor": true,
+   "note": "Noon until eleven, free. Sixty-seven years of animated displays on the plaza, and the last day of this one.",
+   "id": "01-03-san-joses-christmas-in-the-park-final-day"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Golden Gate Park Sunday Roller Disco",
+   "venue": "Skatin' Place, Golden Gate Park",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "dance",
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "free",
+   "start": "13:00",
+   "outdoor": true,
+   "note": "One until five at Skatin' Place, free, bring skates. The sound system is somebody's and has been for forty years.",
+   "id": "01-03-golden-gate-park-sunday-roller-disco"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Sundays at the Beach Chair Yoga",
+   "venue": "The Great Highway",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "street",
+   "cost": "free",
+   "start": "14:00",
+   "outdoor": true,
+   "note": "Two o'clock on the car-free Great Highway, free, chairs provided.",
+   "id": "01-03-sundays-at-the-beach-chair-yoga"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Cuban Rumba Jam",
+   "venue": "La Peña Cultural Center",
+   "city": "Berkeley",
+   "geo": "east-bay",
+   "type": [
+    "concert",
+    "dance"
+   ],
+   "venue_type": "civic",
+   "cost": "free",
+   "start": "15:00",
+   "genre": [
+    "latin and cumbia",
+    "world and traditional"
+   ],
+   "note": "Three o'clock at La Peña, free, donations encouraged — a participatory rumba, so bring hands rather than an instrument.",
+   "id": "01-03-cuban-rumba-jam"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "RÜFÜS DU SOL (DJ Set) with Dixon and Jimi Jules",
+   "venue": "Pier 80",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "16:00",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Four until eleven in the Pier 80 warehouse — a DJ set rather than the band, with Dixon, which is the better half of the billing. The last of the New Year warehouse shows.",
+   "id": "01-03-r-f-s-du-sol-dj-set-with-dixon-and-jimi-jules"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Holidays at Filoli: Holiday Lights",
+   "venue": "Filoli",
+   "city": "Woodside",
+   "geo": "peninsula",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "estate",
+   "cost": "ticketed",
+   "start": "16:00",
+   "outdoor": true,
+   "note": "Four until ten. The holiday dressing stays up until 10 January.",
+   "id": "01-03-holidays-at-filoli-holiday-lights"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Avotcja and Modúpue: Afro-Latin Jazz and Poetry",
+   "venue": "Bird & Beckett Books & Records",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert",
+    "talk"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "sliding scale",
+   "genre": [
+    "jazz",
+    "latin and cumbia"
+   ],
+   "note": "Five o'clock, sliding scale: Avotcja — poet, percussionist, KPOO broadcaster, 85 — with the Modúpue quintet behind her. Sandi Poindexter on violin and Francis Wong on reeds.",
+   "id": "01-03-avotcja-and-mod-pue-afro-latin-jazz-and-poetry"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Lightscape at the San Francisco Botanical Garden: Final Night",
+   "venue": "San Francisco Botanical Garden",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "outdoor"
+   ],
+   "venue_type": "park",
+   "cost": "ticketed",
+   "start": "17:00",
+   "price": "$32 / $27 member",
+   "outdoor": true,
+   "note": "Closing night of the run. Timed entry from five, last entry half eight; several slots were already sold out when this was read.",
+   "id": "01-03-lightscape-at-the-san-francisco-botanical-garden-final-night"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Punch Line Secret Guest List: S.F. Comedy Showcase",
+   "venue": "Punch Line Comedy Club",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "free",
+   "start": "19:00",
+   "confidence": "medium",
+   "note": "Seven o'clock, free with RSVP, 18+, two-drink minimum. The Punch Line's own calendar answered 429 to this run; the listing is off Funcheap.",
+   "id": "01-03-punch-line-secret-guest-list-s-f-comedy-showcase"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Slider, Stain Coalition and $10 Cash Reward",
+   "venue": "Kilowatt",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "ticketed",
+   "start": "19:00",
+   "genre": [
+    "punk and hardcore"
+   ],
+   "note": "Seven o'clock, three local bands, off the DICE feed.",
+   "id": "01-03-slider-stain-coalition-and-10-cash-reward"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Pacific Mambo Orchestra",
+   "venue": "Yoshi's",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "start": "19:00",
+   "price": "$36–65",
+   "genre": [
+    "latin and cumbia"
+   ],
+   "note": "Second night, seven and nine. $36–65.",
+   "id": "01-03-pacific-mambo-orchestra"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Saxophone Colossus Free Masterclass with Craig Handy",
+   "venue": "Bird & Beckett Books & Records",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "talk",
+    "concert"
+   ],
+   "venue_type": "gallery",
+   "cost": "free-ticketed",
+   "start": "20:00",
+   "genre": [
+    "jazz"
+   ],
+   "note": "Eight o'clock, free with registration. Handy played with Mingus Big Band and Betty Carter; this is an hour of him explaining how.",
+   "id": "01-03-saxophone-colossus-free-masterclass-with-craig-handy"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Lord Huron: An Evening With",
+   "venue": "Fox Theater",
+   "city": "Oakland",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "start": "20:00",
+   "price": "sold out",
+   "genre": [
+    "folk and americana",
+    "indie and art rock"
+   ],
+   "note": "Doors half six, show eight, sold out. A two-set evening with no support, which is the format this band has grown into.",
+   "id": "01-03-lord-huron-an-evening-with"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Reggae Sunday: Steady Rockin' Reggae Dance Party",
+   "venue": "The Knockout",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "start": "21:00",
+   "genre": [
+    "reggae"
+   ],
+   "note": "Nine o'clock, the Knockout's standing Sunday.",
+   "id": "01-03-reggae-sunday-steady-rockin-reggae-dance-party"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Nora en Pure",
+   "venue": "The Midway",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "electronic and club"
+   ],
+   "note": "Deep house in the Dogpatch, closing out the Midway's four-night run.",
+   "id": "01-03-nora-en-pure"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "The Pine Box Boys and Lester T. Raww's Graveside Quartet",
+   "venue": "Madrone Art Bar",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "bar",
+   "cost": "free",
+   "genre": [
+    "folk and americana"
+   ],
+   "note": "Murder-ballad string bands on one afternoon bill with The Good Evening Folks and Meredith Edgar. Free, and the most Northern California thing happening on Sunday.",
+   "id": "01-03-the-pine-box-boys-and-lester-t-rawws-graveside-quartet"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "EJ Mathews",
+   "venue": "Biscuits & Blues",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "folk and americana"
+   ],
+   "confidence": "low",
+   "note": "Blues in the Union Square basement room. No time published by Songkick, which is the only route that carries it.",
+   "id": "01-03-ej-mathews"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Lawrence Matthews",
+   "venue": "1649 Hayes St",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "gallery",
+   "cost": "ticketed",
+   "confidence": "low",
+   "note": "A house-show address in the Western Addition — Songkick carries it and nothing else does.",
+   "id": "01-03-lawrence-matthews"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "La Bola Negra (Special 35mm Screening)",
+   "venue": "Roxie Theater",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "film"
+   ],
+   "venue_type": "theater",
+   "cost": "ticketed",
+   "confidence": "medium",
+   "note": "A 35mm print, shown on the 3rd and again on the 9th. The Roxie publishes no time for the Sunday screening.",
+   "id": "01-03-la-bola-negra-special-35mm-screening"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Big Sandy and His Fly-Rite Boys",
+   "venue": "Ivy Room",
+   "city": "Albany",
+   "geo": "east-bay",
+   "type": [
+    "concert"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "genre": [
+    "country",
+    "folk and americana"
+   ],
+   "confidence": "medium",
+   "note": "Thirty-five years of Western swing and hillbilly bop out of Anaheim, in a 150-capacity Albany bar. Funcheap lists a free three o'clock Big Sandy set with no venue, which is probably this one; no route gives the Ivy Room a time.",
+   "id": "01-03-big-sandy-and-his-fly-rite-boys"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "Trevor Wallace",
+   "venue": "San Jose Improv",
+   "city": "San Jose",
+   "geo": "south-bay",
+   "type": [
+    "talk"
+   ],
+   "venue_type": "club",
+   "cost": "ticketed",
+   "confidence": "medium",
+   "note": "Closing show of the Improv's New Year run.",
+   "id": "01-03-trevor-wallace"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "San Francisco 49ers",
+   "venue": "Levi's Stadium",
+   "city": "Santa Clara",
+   "geo": "south-bay",
+   "type": [
+    "sports"
+   ],
+   "venue_type": "stadium",
+   "cost": "ticketed",
+   "confidence": "low",
+   "note": "Regular-season finale at Levi's. Kick-off time not announced when this was compiled; listed for completeness, as the brief asks of arenas and stadiums.",
+   "id": "01-03-san-francisco-49ers"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "FOR-SITE at the Guardhouse: Muzae Sesay and Alexcia Sundra, Attentive Earth",
+   "venue": "Fort Mason Center",
+   "city": "San Francisco",
+   "geo": "sf",
+   "type": [
+    "museum"
+   ],
+   "venue_type": "gallery",
+   "cost": "free",
+   "note": "Two Bay Area painters in the 1901 Guardhouse, up until 24 January and free. Worth pairing with the Sunday farmers market a hundred yards away.",
+   "id": "01-03-for-site-at-the-guardhouse-muzae-sesay-and-alexcia-sundra-attentive-earth"
+  }
+ ]
+}
